@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "destinos": [
   {
    "clave": "tiempo",
@@ -15997,6 +15997,162 @@
     "min": 14,
     "min_libre": 11,
     "km": 3.2
+   }
+  },
+  "4.6834|-74.1126": {
+   "tiempo": {
+    "min": 18,
+    "min_libre": 14,
+    "km": 5.0
+   },
+   "familia": {
+    "min": 42,
+    "min_libre": 22,
+    "km": 9.1
+   }
+  },
+  "4.6256|-74.1312": {
+   "tiempo": {
+    "min": 27,
+    "min_libre": 16,
+    "km": 6.7
+   },
+   "familia": {
+    "min": 13,
+    "min_libre": 10,
+    "km": 3.2
+   }
+  },
+  "4.6809|-74.1048": {
+   "tiempo": {
+    "min": 16,
+    "min_libre": 12,
+    "km": 4.8
+   },
+   "familia": {
+    "min": 40,
+    "min_libre": 18,
+    "km": 8.4
+   }
+  },
+  "4.6790|-74.1039": {
+   "tiempo": {
+    "min": 16,
+    "min_libre": 13,
+    "km": 4.9
+   },
+   "familia": {
+    "min": 39,
+    "min_libre": 17,
+    "km": 8.1
+   }
+  },
+  "4.6711|-74.0981": {
+   "tiempo": {
+    "min": 8,
+    "min_libre": 8,
+    "km": 2.7
+   },
+   "familia": {
+    "min": 38,
+    "min_libre": 21,
+    "km": 8.7
+   }
+  },
+  "4.6374|-74.1283": {
+   "tiempo": {
+    "min": 21,
+    "min_libre": 15,
+    "km": 5.6
+   },
+   "familia": {
+    "min": 17,
+    "min_libre": 11,
+    "km": 4.3
+   }
+  },
+  "4.6436|-74.1338": {
+   "tiempo": {
+    "min": 32,
+    "min_libre": 18,
+    "km": 8.7
+   },
+   "familia": {
+    "min": 12,
+    "min_libre": 8,
+    "km": 2.7
+   }
+  },
+  "4.6069|-74.1346": {
+   "tiempo": {
+    "min": 36,
+    "min_libre": 23,
+    "km": 9.1
+   },
+   "familia": {
+    "min": 11,
+    "min_libre": 10,
+    "km": 3.1
+   }
+  },
+  "4.6404|-74.1276": {
+   "tiempo": {
+    "min": 21,
+    "min_libre": 15,
+    "km": 6.1
+   },
+   "familia": {
+    "min": 17,
+    "min_libre": 11,
+    "km": 4.2
+   }
+  },
+  "4.6425|-74.1260": {
+   "tiempo": {
+    "min": 21,
+    "min_libre": 15,
+    "km": 6.0
+   },
+   "familia": {
+    "min": 18,
+    "min_libre": 12,
+    "km": 4.3
+   }
+  },
+  "4.6791|-74.1001": {
+   "tiempo": {
+    "min": 12,
+    "min_libre": 11,
+    "km": 4.1
+   },
+   "familia": {
+    "min": 45,
+    "min_libre": 21,
+    "km": 9.1
+   }
+  },
+  "4.6200|-74.1296": {
+   "tiempo": {
+    "min": 28,
+    "min_libre": 17,
+    "km": 7.2
+   },
+   "familia": {
+    "min": 10,
+    "min_libre": 8,
+    "km": 2.3
+   }
+  },
+  "4.6581|-74.1182": {
+   "tiempo": {
+    "min": 15,
+    "min_libre": 10,
+    "km": 4.6
+   },
+   "familia": {
+    "min": 30,
+    "min_libre": 15,
+    "km": 7.0
    }
   }
  }
