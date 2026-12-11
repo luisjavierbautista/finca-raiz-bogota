@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-11",
  "destinos": [
   {
    "clave": "tiempo",
@@ -11,7 +11,7 @@
     4
    ],
    "hora": "07:30",
-   "salida_consultada": "2026-12-11T12:30:00Z"
+   "salida_consultada": "2026-12-14T12:30:00Z"
   },
   {
    "clave": "familia",
@@ -23,7 +23,7 @@
     4
    ],
    "hora": "18:00",
-   "salida_consultada": "2026-12-11T23:00:00Z"
+   "salida_consultada": "2026-12-14T23:00:00Z"
   }
  ],
  "edificios": {
@@ -16381,6 +16381,54 @@
     "min": 25,
     "min_libre": 16,
     "km": 7.1
+   }
+  },
+  "4.6142|-74.1246": {
+   "tiempo": {
+    "min": 26,
+    "min_libre": 19,
+    "km": 7.0
+   },
+   "familia": {
+    "min": 15,
+    "min_libre": 13,
+    "km": 3.3
+   }
+  },
+  "4.6293|-74.1333": {
+   "tiempo": {
+    "min": 26,
+    "min_libre": 17,
+    "km": 6.8
+   },
+   "familia": {
+    "min": 10,
+    "min_libre": 8,
+    "km": 2.7
+   }
+  },
+  "4.6477|-74.1177": {
+   "tiempo": {
+    "min": 15,
+    "min_libre": 11,
+    "km": 4.0
+   },
+   "familia": {
+    "min": 21,
+    "min_libre": 14,
+    "km": 5.5
+   }
+  },
+  "4.6609|-74.1302": {
+   "tiempo": {
+    "min": 25,
+    "min_libre": 18,
+    "km": 7.9
+   },
+   "familia": {
+    "min": 21,
+    "min_libre": 15,
+    "km": 6.9
    }
   }
  }
