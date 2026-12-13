@@ -16478,6 +16478,54 @@
     "min_libre": 11,
     "km": 4.2
    }
+  },
+  "4.6098|-74.1469": {
+   "tiempo": {
+    "min": 35,
+    "min_libre": 25,
+    "km": 10.4
+   },
+   "familia": {
+    "min": 12,
+    "min_libre": 11,
+    "km": 2.9
+   }
+  },
+  "4.6219|-74.1280": {
+   "tiempo": {
+    "min": 25,
+    "min_libre": 16,
+    "km": 7.0
+   },
+   "familia": {
+    "min": 11,
+    "min_libre": 9,
+    "km": 2.7
+   }
+  },
+  "4.6409|-74.1281": {
+   "tiempo": {
+    "min": 20,
+    "min_libre": 15,
+    "km": 6.2
+   },
+   "familia": {
+    "min": 15,
+    "min_libre": 11,
+    "km": 4.0
+   }
+  },
+  "4.6452|-74.1400": {
+   "tiempo": {
+    "min": 26,
+    "min_libre": 19,
+    "km": 7.5
+   },
+   "familia": {
+    "min": 10,
+    "min_libre": 9,
+    "km": 3.3
+   }
   }
  }
 }
