@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "destinos": [
   {
    "clave": "tiempo",
@@ -16525,6 +16525,54 @@
     "min": 10,
     "min_libre": 9,
     "km": 3.3
+   }
+  },
+  "4.6140|-74.1233": {
+   "tiempo": {
+    "min": 24,
+    "min_libre": 17,
+    "km": 7.0
+   },
+   "familia": {
+    "min": 20,
+    "min_libre": 14,
+    "km": 5.7
+   }
+  },
+  "4.6749|-74.0915": {
+   "tiempo": {
+    "min": 11,
+    "min_libre": 11,
+    "km": 3.5
+   },
+   "familia": {
+    "min": 39,
+    "min_libre": 23,
+    "km": 9.6
+   }
+  },
+  "4.6308|-74.1550": {
+   "tiempo": {
+    "min": 30,
+    "min_libre": 18,
+    "km": 9.0
+   },
+   "familia": {
+    "min": 6,
+    "min_libre": 6,
+    "km": 2.0
+   }
+  },
+  "4.6682|-74.1283": {
+   "tiempo": {
+    "min": 20,
+    "min_libre": 14,
+    "km": 6.6
+   },
+   "familia": {
+    "min": 25,
+    "min_libre": 17,
+    "km": 7.5
    }
   }
  }
