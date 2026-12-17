@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "destinos": [
   {
    "clave": "tiempo",
@@ -16657,6 +16657,102 @@
     "min": 26,
     "min_libre": 16,
     "km": 6.9
+   }
+  },
+  "4.6275|-74.1569": {
+   "tiempo": {
+    "min": 37,
+    "min_libre": 21,
+    "km": 9.4
+   },
+   "familia": {
+    "min": 10,
+    "min_libre": 9,
+    "km": 2.4
+   }
+  },
+  "4.6163|-74.1357": {
+   "tiempo": {
+    "min": 32,
+    "min_libre": 20,
+    "km": 8.4
+   },
+   "familia": {
+    "min": 6,
+    "min_libre": 5,
+    "km": 1.5
+   }
+  },
+  "4.6704|-74.1086": {
+   "tiempo": {
+    "min": 18,
+    "min_libre": 11,
+    "km": 4.7
+   },
+   "familia": {
+    "min": 31,
+    "min_libre": 15,
+    "km": 6.8
+   }
+  },
+  "4.6711|-74.1131": {
+   "tiempo": {
+    "min": 17,
+    "min_libre": 12,
+    "km": 4.9
+   },
+   "familia": {
+    "min": 33,
+    "min_libre": 18,
+    "km": 7.8
+   }
+  },
+  "4.6284|-74.1445": {
+   "tiempo": {
+    "min": 30,
+    "min_libre": 17,
+    "km": 8.1
+   },
+   "familia": {
+    "min": 4,
+    "min_libre": 3,
+    "km": 1.0
+   }
+  },
+  "4.6302|-74.1376": {
+   "tiempo": {
+    "min": 35,
+    "min_libre": 17,
+    "km": 8.6
+   },
+   "familia": {
+    "min": 7,
+    "min_libre": 5,
+    "km": 1.9
+   }
+  },
+  "4.6416|-74.1253": {
+   "tiempo": {
+    "min": 21,
+    "min_libre": 14,
+    "km": 6.0
+   },
+   "familia": {
+    "min": 19,
+    "min_libre": 12,
+    "km": 4.5
+   }
+  },
+  "4.6526|-74.0833": {
+   "tiempo": {
+    "min": 12,
+    "min_libre": 12,
+    "km": 3.7
+   },
+   "familia": {
+    "min": 43,
+    "min_libre": 25,
+    "km": 11.4
    }
   }
  }
