@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "destinos": [
   {
    "clave": "tiempo",
@@ -11,7 +11,7 @@
     4
    ],
    "hora": "07:30",
-   "salida_consultada": "2026-12-21T12:30:00Z"
+   "salida_consultada": "2026-12-25T12:30:00Z"
   },
   {
    "clave": "familia",
@@ -23,7 +23,7 @@
     4
    ],
    "hora": "18:00",
-   "salida_consultada": "2026-12-21T23:00:00Z"
+   "salida_consultada": "2026-12-25T23:00:00Z"
   }
  ],
  "edificios": {
@@ -16849,6 +16849,18 @@
     "min": 24,
     "min_libre": 16,
     "km": 7.2
+   }
+  },
+  "4.6189|-74.1312": {
+   "tiempo": {
+    "min": 30,
+    "min_libre": 18,
+    "km": 7.7
+   },
+   "familia": {
+    "min": 9,
+    "min_libre": 7,
+    "km": 2.0
    }
   }
  }
