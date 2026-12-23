@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "destinos": [
   {
    "clave": "tiempo",
@@ -16921,6 +16921,30 @@
     "min": 40,
     "min_libre": 23,
     "km": 9.8
+   }
+  },
+  "4.6140|-74.1558": {
+   "tiempo": {
+    "min": 39,
+    "min_libre": 26,
+    "km": 10.4
+   },
+   "familia": {
+    "min": 10,
+    "min_libre": 9,
+    "km": 2.4
+   }
+  },
+  "4.6805|-74.0951": {
+   "tiempo": {
+    "min": 13,
+    "min_libre": 12,
+    "km": 4.2
+   },
+   "familia": {
+    "min": 44,
+    "min_libre": 20,
+    "km": 9.0
    }
   }
  }
