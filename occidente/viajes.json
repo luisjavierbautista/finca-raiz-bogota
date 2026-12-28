@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "destinos": [
   {
    "clave": "tiempo",
@@ -11,7 +11,7 @@
     4
    ],
    "hora": "07:30",
-   "salida_consultada": "2026-12-28T12:30:00Z"
+   "salida_consultada": "2027-01-01T12:30:00Z"
   },
   {
    "clave": "familia",
@@ -23,7 +23,7 @@
     4
    ],
    "hora": "18:00",
-   "salida_consultada": "2026-12-28T23:00:00Z"
+   "salida_consultada": "2027-01-01T23:00:00Z"
   }
  ],
  "edificios": {
